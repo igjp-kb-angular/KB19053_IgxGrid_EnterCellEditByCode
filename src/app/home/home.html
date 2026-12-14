@@ -1,0 +1,10 @@
+<div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <div>
+    <button igxButton="contained" (click)="onClickEditCell()">4 行目の Name セルを編集する</button>
+  </div>
+  <igx-grid [data]="sampleData()" primaryKey="id" [autoGenerate]="false">
+    <igx-column field="name" header="Name" [editable]="true"></igx-column>
+    <igx-column field="country" header="Country" [editable]="true"></igx-column>
+    <igx-column field="age" header="Age" dataType="number" [editable]="true"></igx-column>
+  </igx-grid>
+</div>
